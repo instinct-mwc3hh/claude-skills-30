@@ -1,3 +1,7 @@
-# claude-skills-30
+# سكيلز كلود — ٦٣٦ سكيل جاهز للرفع
 
-30 Claude skills, each as its own zip. Index: index.html
+الصفحة: https://instinct-mwc3hh.github.io/claude-skills-30/
+
+كل سكيل في `skills/<رقم-الريبو>/<اسم-السكيل>.zip`، وجوه كل zip فولدر السكيل نفسه وفيه `SKILL.md` وملف الترخيص بتاع الريبو الأصلي و`SOURCE.txt` فيه لينك الريبو والمسار.
+
+النسخ نازلة من الريبوهات العامة يوم ١٣ ديسمبر ٢٠٢٦. سكيل Karpathy مش مغلّف لأن الريبو الأصلي مالوش ترخيص.
